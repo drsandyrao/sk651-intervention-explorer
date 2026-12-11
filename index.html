@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Explore Support Approaches</title>
+  <meta name="description" content="A plain-language guide to therapy, support, harm reduction, and safety planning approaches.">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="human.css">
+</head>
+<body>
+  <a class="skip" href="#explore">Skip to approaches</a>
+  <header class="hero">
+    <nav><a class="brand" href="#top">SK651 <span>Client Resource</span></a><a href="#about">About this guide</a></nav>
+    <div class="hero-grid" id="top">
+      <div>
+        <p class="eyebrow">You don’t need to know the therapy name</p>
+        <h1>What are you hoping will feel <em>different?</em></h1>
+        <p class="lede">Start with your life, your hopes, and what matters to you. We’ll help you explore kinds of support that may be worth a conversation.</p>
+        <a class="button" href="#pathways">Start with what I need</a>
+      </div>
+      <aside class="hero-card" aria-label="How to use this guide">
+        <p>You are allowed to be unsure.</p>
+        <ul><li>You can ask questions before saying yes</li><li>You can change pace, goals, or providers</li><li>Your culture, identity, access needs, and lived experience belong in the conversation</li></ul>
+      </aside>
+    </div>
+  </header>
+
+  <main>
+    <section class="orientation" aria-labelledby="start-title">
+      <div><p class="eyebrow">Before you choose</p><h2 id="start-title">A good fit is more than a therapy name</h2></div>
+      <div class="orientation-grid">
+        <article><span>01</span><h3>Your goals</h3><p>What would feel different in daily life if support were helping?</p></article>
+        <article><span>02</span><h3>The relationship</h3><p>Do you feel heard, respected, safe, and able to disagree?</p></article>
+        <article><span>03</span><h3>Practical fit</h3><p>Consider cost, access, time, energy, language, culture, and accessibility.</p></article>
+      </div>
+    </section>
+
+    <section class="pathways" id="pathways" aria-labelledby="pathway-title">
+      <div class="pathway-intro"><p class="eyebrow">Start wherever you are</p><h2 id="pathway-title">Which of these sounds closest today?</h2><p>There may be more than one. This is a way into the conversation—not a diagnosis or a test.</p></div>
+      <div class="pathway-grid">
+        <button data-path="skills"><span>“My thoughts or feelings are taking over.”</span><small>Explore practical ways to cope, respond, and feel steadier.</small></button>
+        <button data-path="relationships"><span>“Something in my relationships feels stuck.”</span><small>Explore support focused on connection, conflict, grief, or change.</small></button>
+        <button data-path="change"><span>“I know something needs to change, but I’m not sure how.”</span><small>Explore motivation, goals, strengths, and manageable next steps.</small></button>
+        <button data-path="safety"><span>“Right now, reducing harm or staying safe comes first.”</span><small>Explore harm reduction and personalized safety planning.</small></button>
+      </div>
+      <button class="show-all" data-path="all">I’m not sure—show me everything</button>
+    </section>
+
+    <section class="explorer" id="explore" aria-labelledby="explore-title">
+      <div class="section-head"><div><p class="eyebrow">There are many ways to begin</p><h2 id="explore-title">What support can look like</h2></div><p class="count" id="count"></p></div>
+      <div class="tools">
+        <label class="search"><span>Search</span><input id="search" type="search" placeholder="Try “anxiety”, “family”, or “practical skills”"></label>
+        <div class="filters" role="group" aria-label="Filter approaches">
+          <button class="chip active" data-filter="all">Show all</button><button class="chip" data-filter="skills">Feeling steadier</button><button class="chip" data-filter="relationships">Relationships</button><button class="chip" data-filter="change">Making a change</button><button class="chip" data-filter="safety">Safety & harm reduction</button>
+        </div>
+      </div>
+      <div class="cards" id="cards"></div>
+      <p class="empty" id="empty" hidden>No approaches match that search. Try a broader word.</p>
+    </section>
+
+    <section class="questions">
+      <p class="eyebrow">Take these with you</p><h2>Questions you can ask any provider</h2>
+      <div class="question-list"><p>“What would a typical session look like?”</p><p>“How will we decide together whether this is helping?”</p><p>“How can this be adapted for my culture, identity, disability, or communication needs?”</p><p>“What choices do I have if an exercise does not feel right?”</p></div>
+    </section>
+
+    <section class="about" id="about">
+      <div><p class="eyebrow">About this guide</p><h2>Learning translated into plain language</h2></div>
+      <div><p>This resource was developed from intervention explorations by students in SK651 and supplemented with peer-reviewed literature and clinical guidance. Student work is a starting point; it is not a clinical recommendation.</p><p>Evidence varies by population, outcome, setting, and study quality. A trained provider can help you interpret what applies to your situation.</p><a href="#sources">See evidence notes and sources</a></div>
+    </section>
+
+    <section class="sources" id="sources">
+      <details><summary>Evidence notes and selected sources</summary><div class="source-body"><p>Evidence summaries use cautious language because results do not apply equally to everyone. Selected anchors include:</p><ul>
+        <li><a href="https://www.nice.org.uk/guidance/ng222/chapter/recommendations" target="_blank" rel="noreferrer">NICE: Depression in adults—treatment and management</a></li>
+        <li><a href="https://doi.org/10.3238/arztebl.m2021.0014" target="_blank" rel="noreferrer">Bischof et al.: Motivational interviewing review</a></li>
+        <li><a href="https://pubmed.ncbi.nlm.nih.gov/39489144/" target="_blank" rel="noreferrer">Vermeulen-Oskam et al.: SFBT meta-analysis</a></li>
+        <li><a href="https://www.canada.ca/en/health-canada/services/substance-use/canadian-drugs-substances-strategy/substance-use-services-supports.html" target="_blank" rel="noreferrer">Health Canada: Substance use services and supports</a></li>
+        <li><a href="https://www.ncbi.nlm.nih.gov/books/NBK598420/" target="_blank" rel="noreferrer">WHO evidence review: safety planning</a></li>
+      </ul><p class="small">Last editorial review: December 2026. This is educational information, not diagnosis, treatment, or emergency advice.</p></div></details>
+    </section>
+  </main>
+
+  <aside class="crisis"><div><strong>Need urgent help?</strong><span>If you are in Canada and thinking about suicide, call or text <b>9-8-8</b>, 24/7. If there is immediate danger, call 9-1-1 or go to the nearest emergency department.</span></div><a href="https://988.ca" target="_blank" rel="noreferrer">Visit 9-8-8</a></aside>
+
+  <dialog id="detail"><button class="close" aria-label="Close">×</button><div id="detailContent"></div></dialog>
+  <footer><p>SK651 Client Resource</p><p>Designed for informed, collaborative conversations about support.</p></footer>
+  <script src="app.js"></script>
+</body>
+</html>
